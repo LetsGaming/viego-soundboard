@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# Audio belongs to Riot Games. Never commit it.
+*.ogg
+*.ogg.part
+*.mp3
+*.wav
